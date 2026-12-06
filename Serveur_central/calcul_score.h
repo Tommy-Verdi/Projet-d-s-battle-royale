@@ -1,0 +1,1 @@
+int calculer_score(int des[3]);
